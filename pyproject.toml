@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "qwed-mcp"
 version = "0.3.0"
-description = "MCP Server for QWED Verification - Use QWED verification tools in Claude Desktop, VS Code, and any MCP client"
+description = "MCP server that lets Claude Desktop, VS Code and other MCP clients compute instead of guess: execute_python_code (off by default, allowlisted Python only, runs with the server's privileges) and verification_status to poll its results. Checks a skill manifest at start when QWED_SKILL_MANIFEST is set."
 readme = "README.md"
 license = {file = "LICENSE"}
 authors = [
